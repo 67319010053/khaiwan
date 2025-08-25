@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เมนูอาหาร - Food Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .food-item {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        .food-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .food-image {
+            width: 100%;
+            height: 200px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            overflow: hidden;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .food-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .food-image:hover img {
+            transform: scale(1.1);
+        }
+
+        .food-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .food-description {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .price {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ เมนูอาหารแนะนำ</h1>
+        
+        <div class="menu-container">
+            <div class="food-item">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=300&fit=crop&crop=center" alt="ก๋วยเตี๋ยวต้มยำ" onerror="this.src=''; this.alt='รูปภาพไม่สามารถโหลดได้'; this.style.display='none';">
+                </div>
+                <div class="food-name">ก๋วยเตี๋ยวต้มยำ</div>
+                <div class="food-description">ก๋วยเตี๋ยวเส้นเล็กใสใน น้ำซุปต้มยำรสจัดจ้าน เปรื้อยเปียกไปด้วยรสเปรี้ยว เผ็ด เค็ม หวาน</div>
+                <div class="price">฿ 45</div>
+            </div>
+
+            <div class="food-item">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=300&fit=crop&crop=center" alt="ข้าวผัดกุ้ง" onerror="this.src=''; this.alt='รูปภาพไม่สามารถโหลดได้'; this.style.display='none';">
+                </div>
+                <div class="food-name">ข้าวผัดกุ้ง</div>
+                <div class="food-description">ข้าวผัดหอมๆ ใส่กุ้งสดใหญ่ ผัดกับไข่ หอมใหญ่ และผักชี รสชาติกลมกล่อม อร่อยถูกปาก</div>
+                <div class="price">฿ 65</div>
+            </div>
+
+            <div class="food-item">
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&h=300&fit=crop&crop=center" alt="ส้มตำไทย" onerror="this.src=''; this.alt='รูปภาพไม่สามารถโหลดได้'; this.style.display='none';">
+                </div>
+                <div class="food-name">ส้มตำไทย</div>
+                <div class="food-description">ส้มตำรสแซ่บ ใส่มะละกอสด มะเขือเทศ ถั่วฝักยาว ปรุงรสด้วยน้ำปลา น้ำตาล มะนาว</div>
+                <div class="price">฿ 35</div>
+            </div>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9747c7a111047337',t:'MTc1NjA5MDIwNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
